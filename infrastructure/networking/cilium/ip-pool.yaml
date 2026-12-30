@@ -5,4 +5,4 @@ metadata:
 spec:
   blocks:
   - cidr: "192.168.101.16/28" # /28 boundary aligned. Usable IPs: 192.168.101.17 - 192.168.101.30
-  allowFirstLastIPs: false # Reserve network (.16) and broadcast (.31)
+  allowFirstLastIPs: "No" # Reserve network (.16) and broadcast (.31)
